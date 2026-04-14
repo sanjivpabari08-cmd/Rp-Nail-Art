@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact - RP Nails</title>
+   <link rel="icon" type="image/x-icon" href="nailfavicone.png">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <link rel="stylesheet" href="contact.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+<body>
+<nav class="navbar navbar-inverse navbar-fixed-top">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <img src="logo (2).png" style="height: 70px;">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+
+    </div>
+   <div class="collapse navbar-collapse" id="myNavbar">
+      <ul class="nav navbar-nav navbar-center">
+        <li><a href="index.html"target="_blank">Home</a></li>
+        <li><a href="about.html"target="_blank">About</a></li>
+        <li><a href="service.html"target="_blank">Service</a></li>
+      </ul>
+      <ul class="nav navbar-nav">
+        <li><a href="appointment.html"target="_blank">Appointment</a></li>
+        <li><a href="ourwork.html"target="_blank">Our Work</a></li>
+        <li><a href="contact.html"target="_blank">Contact us</a></li>
+      </ul>
+    </div>  
+    
+  </div>
+</nav>
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-text">
+    <h1>Contact Us📞</h1>
+    <p>We’d Love to Hear From You</p>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="row">
+
+    <!-- CONTACT INFO -->
+    <div class="col-md-5">
+      <div class="contact-info">
+
+        <h3>Get in Touch</h3>
+
+        <p>📍 Nanavati Chowk Shantiniketan Park , Rameshwar Main &nbsp; &nbsp; &nbsp; Road, Raiya Road, Rajkot</p>
+        <p>📞 +91 73833 12056</p>
+        <p>📸 Instagram: __rp_nails3</p>
+
+        <a href="https://wa.me/917383312056" target="_blank" class="btn-whatsapp">
+          Chat on WhatsApp
+        </a>
+
+      </div>
+    </div>
+
+    <!-- FORM -->
+    <div class="col-md-7">
+      <div class="contact-form">
+
+        <h3>Send Message</h3>
+
+        <form onsubmit="sendMessage(); return false;">
+
+          <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+          <input type="tel" id="phone" class="form-control" placeholder="Phone Number" required>
+          <textarea id="message" class="form-control" rows="5" placeholder="Your Message"></textarea>
+
+          <button type="submit" class="btn-send">Send Message</button>
+
+        </form>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- MAP -->
+  <div class="map">
+    <iframe 
+      src="https://maps.google.com/maps?q=Raiya Ring Road Rajkot&t=&z=13&ie=UTF8&iwloc=&output=embed"
+      width="100%" height="300" style="border:0;">
+    </iframe>
+  </div>
+
+</div>
+
+<!-- JS -->
+<script>
+
+function sendMessage() {
+
+  var name = document.getElementById("name").value;
+  var phone = document.getElementById("phone").value;
+  var message = document.getElementById("message").value;
+
+  var text =
+    "💬 *RP Nails Contact* %0A%0A" +
+    "👤 Name: " + name + "%0A" +
+    "📞 Phone: " + phone + "%0A" +
+    "📝 Message: " + message;
+
+  var url = "https://wa.me/917383312056?text=" + text;
+
+  window.open(url, "_blank");
+}
+
+</script>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4 footer-box">
+        <h2 class="footer-logo">RP Nail Salon</h2>
+        <p>Premium nail services designed to enhance your beauty. From elegant styles to creative nail art — we deliver perfection.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/__rp_nails3/" target="_blank" title="Instagram">
+            <span class="glyphicon glyphicon-camera"></span>
+          </a>
+          <a href="https://wa.me/917383312056?text=Hello%20RP%20Nail%20Salon,%20I%20want%20to%20book%20an%20appointment." target="_blank" title="WhatsApp">
+            <span class="glyphicon glyphicon-comment"></span>
+          </a>
+        </div>
+      </div>
+      <div class="col-md-4 footer-box">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html" target="_blank">Home</a></li>
+          <li><a href="about.html"  target="_blank">About Us</a></li>
+          <li><a href="service.html"  target="_blank">Services</a></li>
+          <li><a href="ourwork.html"  target="_blank">Our Work</a></li>
+          <li><a href="contact.html"  target="_blank">Book Appointment</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 footer-box">
+        <h3>Contact Info</h3>
+        <p><span class="glyphicon glyphicon-earphone"></span> <a href="tel:+917383312056">+91 7383312056</a></p>
+        <p><span class="glyphicon glyphicon-envelope"></span> <a href="mailto:rpnailsalon@gmail.com">rpnailsalon@gmail.com</a></p>
+        <p><span class="glyphicon glyphicon-camera"></span> <a href="https://www.instagram.com/__rp_nails3/" target="_blank">@__rp_nails3</a></p>
+        <p><span class="glyphicon glyphicon-comment"></span> <a href="https://wa.me/917383312056?text=Hello%20RP%20Nail%20Salon,%20I%20want%20to%20book%20an%20appointment." target="_blank">Chat on WhatsApp</a></p>
+        <p><span class="glyphicon glyphicon-map-marker"></span> Shantiniketan Society Main Road, Raiya Ring Road, Girirajnagar, Rajkot</p>
+        <p><a href="https://maps.app.goo.gl/N9UoShvNEKsUhBQy6" target="_blank">View on Google Maps</a></p>
+        <iframe src="https://www.google.com/maps?q=Main Road, Raiya Ring Road, Girirajnagar, Rajkot, Gujarat 360007&output=embed" loading="lazy"></iframe>
+      </div>
+       <a href="https://wa.me/917383312056" target="_blank" class="wp-icon-box">
+  <i class="bi bi-whatsapp"></i>
+</a>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 RP Nail Salon | All Rights Reserved</p>
+    </div>
+  </div>
+</footer>
