@@ -133,7 +133,7 @@ font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
   }
 
   .hero-text {
-    left: 27%; /* center */
+    left: 37%; /* center */
     top: 50%;
     transform: translate(-50%, -50%);
     width: 90%;
